@@ -22,8 +22,7 @@ Using open-source code from fellow amateur radio operator ZR6TG, I have made som
 
 https://qsl.net/ct1ejc/forum1/conteudo/programasgratis/Opentuner.zip
 
-To select a station on TUNER1 or TUNER2:
-Right-click next to "Change frequency." Select the desired frequency from the list, then click the left mouse button.
+
 
 Video recording:
 Open the main/settings window and, under "Media Video Path," select a path within the directory where the program is installed.
