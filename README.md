@@ -15,16 +15,7 @@ The program is protected by Avast antivirus and is free of viruses.
 
 
 -------------------------------------------------------------------------------------------------------------------------------------------
-                                               HELP
+                                              
   
 
-Using open-source code from fellow amateur radio operator ZR6TG, I have made some modifications to the program to improve certain aspects. OpenTuner has been tested with the Pico Tuner hardware (a variant of the Minitiouner). The complete program is available at:
 
-https://qsl.net/ct1ejc/forum1/conteudo/programasgratis/Opentuner.zip
-
-
-
-Video recording:
-Open the main/settings window and, under "Media Video Path," select a path within the directory where the program is installed.
-For example, you can choose the "Videos" folder included within the program's directory. You may also keep the default setting.
-Click "(R) Record" on TUNER1 or TUNER2.
